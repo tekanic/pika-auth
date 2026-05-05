@@ -1,0 +1,16 @@
+name: pika-auth
+version: 0.1.0
+
+authors:
+  - tekanic
+
+description: Authentication strategies for Pika — Bearer token, API key, HTTP Basic
+
+dependencies:
+  pika:
+    github: tekanic/pika
+    version: "~> 0.1"
+
+crystal: ">= 1.0.0"
+
+license: MIT
